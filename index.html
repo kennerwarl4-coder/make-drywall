@@ -5,12 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Faça em Drywall — Manual Ilustrado em PDF para Instalar na Sua Casa</title>
   <meta name="description" content="Aprenda a instalar drywall na sua casa, da compra do material à parede pronta para pintar, mesmo que você nunca tenha usado uma parafusadeira.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="preload" href="fonts/lilita-one-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/nunito-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" type="image/webp" fetchpriority="high" href="assets/mockup-manual.webp" imagesrcset="assets/mockup-manual-480.webp 480w, assets/mockup-manual-720.webp 720w, assets/mockup-manual.webp 960w" imagesizes="(max-width: 520px) calc(100vw - 36px), 480px">
   <link rel="stylesheet" href="styles.css">
   <!-- Meta Pixel Code -->
   <script>
+  // Carrega o pixel depois que a página abre, para não atrasar a primeira tela.
+  window.addEventListener('load', function () {
   !function(f,b,e,v,n,t,s)
   {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
   n.callMethod.apply(n,arguments):n.queue.push(arguments)};
@@ -21,6 +23,7 @@
   'https://connect.facebook.net/en_US/fbevents.js');
   fbq('init', '1784316463301925');
   fbq('track', 'PageView');
+  });
   </script>
   <noscript><img height="1" width="1" style="display:none"
   src="https://www.facebook.com/tr?id=1784316463301925&ev=PageView&noscript=1"
@@ -44,7 +47,7 @@
         Mesmo que você nunca tenha usado uma parafusadeira. Cada passo tem um desenho, pouco texto e uma conferência antes de seguir.
       </p>
 
-      <img src="assets/mockup-manual.png" alt="Manual Faça em Drywall com capa amarela, celular aberto no passo a passo, trena, parafusadeira e pedaço de perfil metálico" class="hero-mockup" width="720" height="540">
+      <img alt="Manual Faça em Drywall com capa amarela, celular aberto no passo a passo, trena, parafusadeira e pedaço de perfil metálico" class="hero-mockup" src="assets/mockup-manual.webp" srcset="assets/mockup-manual-480.webp 480w, assets/mockup-manual-720.webp 720w, assets/mockup-manual.webp 960w" sizes="(max-width: 520px) calc(100vw - 36px), 480px" width="960" height="720" fetchpriority="high" decoding="async">
 
       <p class="hero-price-row">
         <span class="hero-price-label">A partir de</span>
@@ -127,14 +130,14 @@
 
         <div class="photo-pair">
           <figure class="photo-tile">
-            <img src="assets/hero-camila-drywall.jpg" alt="Mulher montando drywall no quarto com parafusadeira pela primeira vez" loading="lazy">
+            <img alt="Mulher montando drywall no quarto com parafusadeira pela primeira vez" src="assets/hero-camila-drywall.webp" width="720" height="540" loading="lazy" decoding="async">
             <figcaption>
               <span class="photo-tag">Para quem começa do zero</span>
               Como a Camila, 34 anos, que nunca usou parafusadeira e queria o quarto arrumado sem dívida: do primeiro furo ao armário firme.
             </figcaption>
           </figure>
           <figure class="photo-tile">
-            <img src="assets/anderson-tv-wall.jpg" alt="Homem conferindo com nível a parede da TV em drywall com nichos" loading="lazy">
+            <img alt="Homem conferindo com nível a parede da TV em drywall com nichos" src="assets/anderson-tv-wall.webp" width="720" height="540" loading="lazy" decoding="async">
             <figcaption>
               <span class="photo-tag">Para quem resolve no fim de semana</span>
               Como o Anderson, 38 anos, que quer dividir o quarto ou fazer a parede da TV com junta lisa e peso garantido.
@@ -154,7 +157,7 @@
         </div>
 
         <div class="method-box">
-          <img src="assets/painel-treino.jpg" alt="Painel de treino de drywall de 60 por 80 cm mostrando perfil metálico e chapa com fita e parafuso" loading="lazy">
+          <img alt="Painel de treino de drywall de 60 por 80 cm mostrando perfil metálico e chapa com fita e parafuso" src="assets/painel-treino.webp" width="720" height="540" loading="lazy" decoding="async">
 
           <ol class="method-steps">
             <li>
@@ -210,7 +213,7 @@
         <p class="section-sub">Quem nunca fez obra imagina que precisa de uma oficina inteira. No drywall, a única ferramenta elétrica é a parafusadeira, e ela dá para pedir emprestada.</p>
 
         <div class="tools-layout">
-          <img src="assets/ferramentas-kit.png" alt="Caixa de ferramentas pequena e aberta com trena, nível, lápis, estilete, tesoura para perfil, espátula, lixa, óculos e luvas, e uma parafusadeira ao lado com etiqueta de emprestada" class="tools-img" loading="lazy">
+          <img alt="Caixa de ferramentas pequena e aberta com trena, nível, lápis, estilete, tesoura para perfil, espátula, lixa, óculos e luvas, e uma parafusadeira ao lado com etiqueta de emprestada" class="tools-img" src="assets/ferramentas-kit.webp" width="600" height="548" loading="lazy" decoding="async">
 
           <div class="tools-groups">
             <div class="tools-group">
@@ -264,7 +267,7 @@
 
         <div class="project-grid">
           <article class="project-card">
-            <img src="assets/projeto-guarda-roupa.jpg" alt="Guarda-roupa aberto de drywall com nichos e cabideiro no quarto" loading="lazy">
+            <img alt="Guarda-roupa aberto de drywall com nichos e cabideiro no quarto" src="assets/projeto-guarda-roupa.webp" width="520" height="390" loading="lazy" decoding="async">
             <div class="project-body">
               <span class="project-num">1</span>
               <h3>Guarda-roupa aberto</h3>
@@ -272,7 +275,7 @@
             </div>
           </article>
           <article class="project-card">
-            <img src="assets/projeto-closet-l.jpg" alt="Closet em L de drywall com prateleiras e cabideiros" loading="lazy">
+            <img alt="Closet em L de drywall com prateleiras e cabideiros" src="assets/projeto-closet-l.webp" width="520" height="390" loading="lazy" decoding="async">
             <div class="project-body">
               <span class="project-num">2</span>
               <h3>Closet em L</h3>
@@ -280,7 +283,7 @@
             </div>
           </article>
           <article class="project-card">
-            <img src="assets/projeto-painel-tv.jpg" alt="Painel de TV em drywall com nicho iluminado na sala" loading="lazy">
+            <img alt="Painel de TV em drywall com nicho iluminado na sala" src="assets/projeto-painel-tv.webp" width="520" height="390" loading="lazy" decoding="async">
             <div class="project-body">
               <span class="project-num">3</span>
               <h3>Painel de TV com nicho</h3>
@@ -288,7 +291,7 @@
             </div>
           </article>
           <article class="project-card">
-            <img src="assets/projeto-divisoria.jpg" alt="Parede divisória de drywall separando quarto em dois ambientes" loading="lazy">
+            <img alt="Parede divisória de drywall separando quarto em dois ambientes" src="assets/projeto-divisoria.webp" width="520" height="390" loading="lazy" decoding="async">
             <div class="project-body">
               <span class="project-num">4</span>
               <h3>Parede divisória</h3>
@@ -296,7 +299,7 @@
             </div>
           </article>
           <article class="project-card">
-            <img src="assets/projeto-cabeceira.jpg" alt="Cabeceira de drywall com nichos laterais atrás da cama" loading="lazy">
+            <img alt="Cabeceira de drywall com nichos laterais atrás da cama" src="assets/projeto-cabeceira.webp" width="520" height="390" loading="lazy" decoding="async">
             <div class="project-body">
               <span class="project-num">5</span>
               <h3>Cabeceira com nichos</h3>
@@ -304,7 +307,7 @@
             </div>
           </article>
           <article class="project-card">
-            <img src="assets/projeto-cafe.jpg" alt="Cantinho do café em nicho de drywall com prateleiras" loading="lazy">
+            <img alt="Cantinho do café em nicho de drywall com prateleiras" src="assets/projeto-cafe.webp" width="520" height="390" loading="lazy" decoding="async">
             <div class="project-body">
               <span class="project-num">6</span>
               <h3>Cantinho do café</h3>
@@ -321,7 +324,7 @@
         </div>
 
         <div class="inside-box">
-          <img src="assets/pagina-projeto.jpg" alt="Página do PDF do projeto Painel de TV com nicho mostrando desenho com medidas, lista de compra, pontos de reforço e passo a passo" loading="lazy">
+          <img alt="Página do PDF do projeto Painel de TV com nicho mostrando desenho com medidas, lista de compra, pontos de reforço e passo a passo" src="assets/pagina-projeto.webp" width="640" height="960" loading="lazy" decoding="async">
           <div>
             <h3>Em cada projeto você recebe</h3>
             <ul class="clean-checklist">
@@ -393,7 +396,7 @@
 
         <div class="bonus-stack">
           <article class="bonus-item">
-            <img src="assets/bonus-projetos.png" alt="Pasta com folhas de projetos de drywall com desenhos e medidas" loading="lazy">
+            <img alt="Pasta com folhas de projetos de drywall com desenhos e medidas" src="assets/bonus-projetos.webp" width="320" height="320" loading="lazy" decoding="async">
             <div>
               <span class="bonus-pill">BÔNUS 1 · 300 PROJETOS PARA A CASA</span>
               <h3>Projetos com desenho, medidas e passo a passo</h3>
@@ -402,7 +405,7 @@
           </article>
 
           <article class="bonus-item">
-            <img src="assets/bonus-lista-loja.png" alt="Folha da Lista de loja em uma prancheta, com celular e parafusos ao lado" loading="lazy">
+            <img alt="Folha da Lista de loja em uma prancheta, com celular e parafusos ao lado" src="assets/bonus-lista-loja.webp" width="320" height="320" loading="lazy" decoding="async">
             <div>
               <span class="bonus-pill">BÔNUS 2</span>
               <h3>Lista de loja pronta para mostrar no balcão</h3>
@@ -411,7 +414,7 @@
           </article>
 
           <article class="bonus-item">
-            <img src="assets/bonus-fichas-obra.png" alt="Fichas de obra impressas com lápis de carpinteiro e trena" loading="lazy">
+            <img alt="Fichas de obra impressas com lápis de carpinteiro e trena" src="assets/bonus-fichas-obra.webp" width="320" height="320" loading="lazy" decoding="async">
             <div>
               <span class="bonus-pill">BÔNUS 3</span>
               <h3>Fichas de obra para imprimir</h3>
@@ -461,7 +464,7 @@
           <!-- Plano Essencial -->
           <div class="offer-card">
             <span class="offer-plan-tag">Plano Essencial</span>
-            <img src="assets/mockup-manual.png" alt="Manual Faça em Drywall em PDF" class="offer-img" loading="lazy">
+            <img alt="Manual Faça em Drywall em PDF" class="offer-img" src="assets/mockup-manual.webp" srcset="assets/mockup-manual-480.webp 480w, assets/mockup-manual-720.webp 720w, assets/mockup-manual.webp 960w" sizes="240px" width="960" height="720" loading="lazy" decoding="async">
             <h3 class="offer-title">Para começar a sua obra</h3>
 
             <ul class="offer-list">
@@ -478,16 +481,16 @@
             <p class="giant-price"><small>R$</small> 14<small>,90</small></p>
             <p class="offer-payment-note">pagamento único · acesso imediato</p>
 
-            <button type="button" class="cta-btn cta-btn--secondary js-buy-btn" data-plan="essencial">
+            <a class="cta-btn cta-btn--secondary js-checkout" href="https://herogateway.com/c/SEXFVV6D/MX8SXWFG" data-plan="essencial" data-value="14.90">
               <span><span class="cta-text-white">QUERO O</span> <span class="cta-text-yellow">ESSENCIAL</span></span>
-            </button>
+            </a>
           </div>
 
           <!-- Plano Completo -->
           <div class="offer-card offer-card--premium">
             <span class="offer-ribbon">MAIS ESCOLHIDO</span>
             <span class="offer-plan-tag offer-plan-tag--premium">Plano Completo</span>
-            <img src="assets/mockup-completo.png" alt="Manual Faça em Drywall com os 300 projetos, a Lista de loja e as Fichas de obra" class="offer-img" loading="lazy">
+            <img alt="Manual Faça em Drywall com os 300 projetos, a Lista de loja e as Fichas de obra" class="offer-img" src="assets/mockup-completo.webp" width="600" height="450" loading="lazy" decoding="async">
             <h3 class="offer-title">Para mudar a casa toda</h3>
 
             <ul class="offer-list">
@@ -503,9 +506,9 @@
             <p class="giant-price"><small>R$</small> 29<small>,90</small></p>
             <p class="offer-payment-note">pagamento único · diferença de só R$ 15 para levar tudo</p>
 
-            <button type="button" class="cta-btn js-buy-btn" data-plan="completo">
+            <a class="cta-btn js-checkout" href="https://herogateway.com/c/ZXAM6RJY/DZSHQ2WL" data-plan="completo" data-value="29.90">
               <span><span class="cta-text-white">QUERO O</span> <span class="cta-text-yellow">COMPLETO</span></span>
-            </button>
+            </a>
           </div>
         </div>
 
@@ -589,62 +592,6 @@
     </div>
   </footer>
 
-  <!-- MODAL DE CHECKOUT (+ ORDER BUMP). Depois do pagamento: upsell.html → downsell.html → obrigado.html -->
-  <div class="modal-backdrop" id="checkout-modal" hidden aria-hidden="true">
-    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
-      <button type="button" class="modal-close" id="modal-close" aria-label="Fechar janela">✕</button>
-
-      <!-- ETAPA 1: CHECKOUT + ORDER BUMP -->
-      <div class="funnel-step" id="step-checkout">
-        <span class="funnel-pill">PASSO 1 · FINALIZAR PEDIDO</span>
-        <h3 id="modal-title">Você escolheu: <span id="selected-plan-name">Plano Completo</span></h3>
-
-        <div class="checkout-summary">
-          <div>
-            <strong id="summary-plan-label">Faça em Drywall — Completo</strong>
-            <span id="summary-plan-desc">Manual +100 capítulos + 300 projetos + Lista de loja + Fichas de obra</span>
-          </div>
-          <span class="checkout-price" id="summary-plan-price">R$ 29,90</span>
-        </div>
-
-        <form id="checkout-form" class="checkout-form">
-          <div class="form-row">
-            <label for="buyer-name">Seu nome</label>
-            <input type="text" id="buyer-name" placeholder="Ex.: Camila ou Anderson" required>
-          </div>
-          <div class="form-row">
-            <label for="buyer-email">Seu e-mail (para receber o PDF)</label>
-            <input type="email" id="buyer-email" placeholder="voce@email.com" required>
-          </div>
-
-          <label class="order-bump" for="bump-revista">
-            <div class="order-bump__head">
-              <input type="checkbox" id="bump-revista">
-              <span>ADICIONAR POR + R$ 9,90 (OFERTA DO CHECKOUT)</span>
-            </div>
-            <div class="order-bump__body">
-              <img src="assets/bump-acabamento-revista.png" alt="Capa do guia Acabamento de Revista" class="funnel-thumb">
-              <div>
-                <strong>Sim! Quero o guia em PDF “Acabamento de Revista”</strong>
-                <p>Já vai fazer a parede? Deixe com cara de casa pronta: ripado, boiserie, cores, pintura e fita de LED.</p>
-              </div>
-            </div>
-          </label>
-
-          <div class="checkout-total">
-            <span>Total hoje:</span>
-            <strong id="checkout-total-value">R$ 29,90</strong>
-          </div>
-
-          <button type="submit" class="cta-btn cta-btn--modal">
-            <span><span class="cta-text-white">LIBERAR MEU</span> <span class="cta-text-yellow">PDF AGORA</span></span>
-          </button>
-          <p class="checkout-safe">Compra segura · 7 dias de garantia</p>
-        </form>
-      </div>
-    </div>
-  </div>
-
-  <script src="script.js"></script>
+  <script src="script.js" defer></script>
 </body>
 </html>

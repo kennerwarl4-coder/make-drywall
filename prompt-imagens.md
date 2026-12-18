@@ -204,6 +204,15 @@ Faixa vermelha #C8161D no rodapé da imagem, de ponta a ponta, com o texto branc
 Deixe uma margem de respiro nas bordas: nada importante encostado nos cantos.
 ```
 
+**`capa-app-drywall-na-foto.png`**: capa do upsell e do downsell (App Drywall na Foto)
+```
+Estilo A com fundo raiado amarelo, quadrado 1:1. No centro, um celular moderno grande, em pé e levemente virado em 3/4, com o app "DRYWALL NA FOTO" aberto: faixa amarela #FFD21F no topo com o nome do app; embaixo, a foto de uma parede vazia de um quarto com setas e cotas de medida desenhadas por cima ("3,20 m" e "2,60 m"); depois um bloco "MATERIAL" com 3 linhas de ícone + quantidade; e um botão vermelho "VER PASSO A PASSO".
+Atrás do celular, um pouco menor, um segundo celular com a câmera aberta fotografando a mesma parede, com uma seta curva amarela indo dele para o celular da frente. Na frente, uma trena amarela.
+Selo redondo vermelho no canto superior direito: "É SÓ TIRAR A FOTO".
+Faixa azul-marinho #1B2550 no rodapé da imagem, de ponta a ponta, com o texto branco grosso "APP DRYWALL NA FOTO".
+Deixe uma margem de respiro nas bordas: nada importante encostado nos cantos.
+```
+
 ### Banners do checkout · gerar em 1536×1024 e recortar
 
 O banner do checkout é horizontal e baixo, e o tamanho muda de plataforma para plataforma. Veja o tamanho que a sua pede (por exemplo, 1200×300) e recorte a imagem gerada para ele. Por isso o prompt pede tudo concentrado numa **faixa horizontal no meio da imagem**: o recorte tira só fundo de cima e de baixo.

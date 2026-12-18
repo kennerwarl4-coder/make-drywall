@@ -5,12 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Compra confirmada — Faça em Drywall</title>
   <meta name="robots" content="noindex, nofollow">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="preload" href="fonts/lilita-one-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/nunito-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" type="image/webp" fetchpriority="high" href="assets/mockup-manual.webp" imagesrcset="assets/mockup-manual-480.webp 480w, assets/mockup-manual-720.webp 720w, assets/mockup-manual.webp 960w" imagesizes="(max-width: 476px) calc(100vw - 36px), 440px">
   <link rel="stylesheet" href="styles.css">
   <!-- Meta Pixel Code -->
   <script>
+  // Carrega o pixel depois que a página abre, para não atrasar a primeira tela.
+  window.addEventListener('load', function () {
   !function(f,b,e,v,n,t,s)
   {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
   n.callMethod.apply(n,arguments):n.queue.push(arguments)};
@@ -21,6 +23,7 @@
   'https://connect.facebook.net/en_US/fbevents.js');
   fbq('init', '1784316463301925');
   fbq('track', 'PageView');
+  });
   </script>
   <noscript><img height="1" width="1" style="display:none"
   src="https://www.facebook.com/tr?id=1784316463301925&ev=PageView&noscript=1"
@@ -51,7 +54,7 @@
         Enviamos o PDF para <strong class="js-email">o seu e-mail</strong>. Abra no celular ou imprima e comece pelo <strong>painel de treino de 60 × 80 cm</strong>.
       </p>
 
-      <img src="assets/mockup-manual.png" alt="Manual Faça em Drywall com capa amarela e celular aberto no passo a passo" class="funnel-product-img funnel-product-img--wide" width="720" height="540">
+      <img alt="Manual Faça em Drywall com capa amarela e celular aberto no passo a passo" class="funnel-product-img funnel-product-img--wide" src="assets/mockup-manual.webp" srcset="assets/mockup-manual-480.webp 480w, assets/mockup-manual-720.webp 720w, assets/mockup-manual.webp 960w" sizes="(max-width: 476px) calc(100vw - 36px), 440px" width="960" height="720" fetchpriority="high" decoding="async">
     </div>
   </section>
 
@@ -84,15 +87,6 @@
           </li>
         </ol>
 
-        <div class="receipt-card receipt-card--page" id="receipt" hidden>
-          <h3>Resumo do seu pedido</h3>
-          <ul id="receipt-items"></ul>
-          <div class="receipt-total">
-            <span>Total</span>
-            <strong id="receipt-total">R$ 0,00</strong>
-          </div>
-        </div>
-
         <div class="support-box">
           <h3>Não recebeu o e-mail?</h3>
           <p>Espere alguns minutos e confira Spam e Promoções. Se ainda não chegou, fale com a gente em <a href="mailto:suporte@seudominio.com.br">suporte@seudominio.com.br</a> e mandamos de novo.</p>
@@ -115,6 +109,5 @@
     </div>
   </footer>
 
-  <script src="funnel.js"></script>
 </body>
 </html>
