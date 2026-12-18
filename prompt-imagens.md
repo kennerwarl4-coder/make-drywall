@@ -243,6 +243,90 @@ Se a plataforma pedir um banner mais alto (por exemplo, 1200×400), peça: "refa
 
 ---
 
+## 5. Criativos para anúncio (Meta Ads) · 8 imagens 1:1 · 1024×1024
+
+Cada criativo testa um ângulo diferente da página de vendas. Rode todos e mantenha os que trouxerem venda mais barata.
+
+Cole o bloco abaixo na mesma conversa do guia de estilo (bloco 1), antes de pedir os criativos:
+
+```
+Agora vou pedir criativos de anúncio para Instagram e Facebook, quadrados 1:1. Regras para TODOS:
+- Precisam chamar atenção no feed em menos de 1 segundo: um elemento principal grande, contraste forte, nada de imagem poluída.
+- Paleta da marca: amarelo #FFD21F, vermelho #C8161D, azul-marinho #1B2550, verde #1FA44A, branco.
+- Texto na imagem: no máximo um título curto e uma linha de apoio, em português do Brasil com acentos corretos, na mesma tipografia grossa e arredondada de pôster. Título bem grande e legível no celular.
+- Deixe uma margem de respiro de uns 6% em todas as bordas: nenhum texto encostado no canto.
+- Sem logotipos de outras marcas (YouTube, lojas, fabricantes de ferramenta), sem marca d'água.
+- Quando eu disser "estilo A", é o render 3D de produto do guia; quando disser "estilo B", é foto realista de casa brasileira simples.
+Responda só "Entendi".
+```
+
+**`criativo-01-oferta.png`**: o produto e o preço
+```
+Estilo A, quadrado 1:1, fundo sol raiado amarelo (raios #FFD21F e #FFE45C). No centro, o manual com a CAPA PADRÃO em pé, com uma pilha de folhas de projeto em leque atrás e um celular mostrando o passo a passo ao lado; na frente, uma trena amarela e uma parafusadeira.
+Título no topo, azul-marinho: "APRENDA A INSTALAR DRYWALL NA SUA CASA".
+Selo redondo vermelho grande à direita: "A PARTIR DE R$ 14,90".
+Faixa azul-marinho no rodapé com texto branco: "+100 CAPÍTULOS · 300 PROJETOS".
+```
+
+**`criativo-02-orcamento.png`**: o orçamento caro
+```
+Quadrado 1:1, fundo amarelo liso #FFD21F. Composição dividida ao meio na diagonal.
+Lado esquerdo: uma folha de orçamento de móveis planejados sobre uma mesa, com o título "ORÇAMENTO" e o valor total escondido por um grande círculo vermelho de caneta e um ponto de exclamação. Sem números legíveis.
+Lado direito (estilo A): o manual com a CAPA PADRÃO, uma trena e uma parafusadeira.
+Título no topo, azul-marinho, bem grande: "O ORÇAMENTO DO PLANEJADO ASSUSTOU?".
+Linha de apoio no rodapé, numa faixa vermelha com texto branco: "FAÇA VOCÊ MESMO EM DRYWALL".
+```
+
+**`criativo-03-painel-treino.png`**: começar do zero sem medo
+```
+Estilo B, quadrado 1:1. Foto realista de um painel de treino de drywall pequeno (60 × 80 cm) em pé sobre um tapete de borracha no chão da sala: metade mostra a estrutura de perfis metálicos galvanizados, a outra metade tem a chapa branca parafusada com fita e massa na junta. Ferramentas ao lado no chão: parafusadeira, espátula e trena. Luz natural.
+Faixa amarela #FFD21F no topo com título azul-marinho: "TREINE ANTES NUM PAINEL DE 60 × 80 CM".
+Etiqueta branca no rodapé com texto azul-marinho: "SEM MEDO DE ERRAR NA PAREDE DE VERDADE".
+```
+
+**`criativo-04-ferramentas.png`**: não precisa de muita ferramenta
+```
+Estilo A, quadrado 1:1, fundo sol raiado amarelo. No centro, uma caixa de ferramentas plástica amarela PEQUENA e aberta com poucas ferramentas: trena, lápis, nível curto, estilete, tesoura de cortar perfil, espátula, lixa, óculos e luvas. Ao lado, uma parafusadeira com uma etiqueta de papel kraft escrita à mão "EMPRESTADA".
+Título no topo, azul-marinho: "SUAS FERRAMENTAS CABEM NUMA CAIXA PEQUENA".
+No rodapé, dois chips brancos com o texto em vermelho riscado: "SERRA ELÉTRICA" e "BETONEIRA".
+```
+
+**`criativo-05-projetos.png`**: a variedade de projetos
+```
+Quadrado 1:1. Mosaico 3 × 3 de fotos realistas (estilo B) de móveis e paredes de drywall prontos em casas brasileiras simples, com bordas brancas finas entre as fotos: guarda-roupa aberto com roupas, closet em L, painel de TV com nicho iluminado, parede divisória com porta, cabeceira com nichos, cantinho do café, nicho de parede, escrivaninha em nicho e estante. Na foto do centro, em vez de foto, um quadrado amarelo #FFD21F com o texto azul-marinho grande "300 PROJETOS".
+Faixa azul-marinho no rodapé com texto branco: "COM MEDIDAS, LISTA DE COMPRA E PASSO A PASSO".
+```
+
+**`criativo-06-antes-depois.png`**: a transformação
+```
+Estilo B, quadrado 1:1, dividido verticalmente ao meio, o MESMO quarto simples no mesmo ângulo.
+Esquerda: parede vazia, roupas penduradas numa arara de metal e caixas no chão, quarto bagunçado. Etiqueta vermelha no topo: "ANTES".
+Direita: a mesma parede agora com um guarda-roupa aberto de drywall pintado de branco, com nichos, cabideiro e roupas organizadas. Etiqueta verde no topo: "DEPOIS".
+Faixa amarela #FFD21F no rodapé, de ponta a ponta, com título azul-marinho: "DO QUARTO SEM ARMÁRIO AO GUARDA-ROUPA PRONTO".
+```
+
+**`criativo-07-videos-soltos.png`**: o problema do conteúdo solto
+```
+Quadrado 1:1, fundo azul-marinho #1B2550.
+Lado esquerdo: um celular com a tela cheia de miniaturas de vídeo genéricas e bagunçadas, sem nenhum logotipo, com pontos de interrogação vermelhos flutuando em volta. Etiqueta vermelha embaixo: "10 VÍDEOS SOLTOS".
+Lado direito (estilo A): o manual com a CAPA PADRÃO aberto, mostrando um desenho técnico com cotas e uma lista numerada. Etiqueta verde embaixo: "TUDO NA ORDEM CERTA".
+Título no topo, amarelo #FFD21F, bem grande: "MEDIDA, LISTA DE COMPRA E PASSO A PASSO NUM LUGAR SÓ".
+```
+
+**`criativo-08-primeira-vez.png`**: a pessoa iniciante
+```
+Estilo B, MAS com pessoa, quadrado 1:1. Mulher brasileira de uns 34 anos, roupa de casa confortável, óculos de proteção, sorrindo confiante enquanto parafusa uma chapa de drywall num quarto simples, com perfis metálicos aparecendo do lado ainda aberto. Ela ocupa o lado direito da imagem; o lado esquerdo tem parede clara para o texto.
+Título à esquerda, azul-marinho, bem grande, em 3 linhas: "NUNCA USOU PARAFUSADEIRA?".
+Etiqueta amarela #FFD21F abaixo do título, com texto azul-marinho: "O MANUAL TE GUIA PASSO A PASSO".
+```
+
+**Dicas para os criativos**
+- Confira os acentos de cada texto ("CAPÍTULOS", "VOCÊ", "ORÇAMENTO"). Se vier errado: "refaça igual, só corrigindo o texto para: ...".
+- O ChatGPT gera em 1024×1024. O Meta aceita, mas o tamanho recomendado é 1080×1080: amplie no Canva ou em qualquer editor antes de subir.
+- O antes e depois (criativo 6) e os projetos (criativo 5) são imagens ilustrativas. Não apresente como foto de cliente real.
+
+---
+
 ## Dicas
 
 - O ChatGPT erra acento em texto de imagem. Confira "FAÇA", "CÔMODO", "LISTA DE LOJA" etc. Se vier errado, peça: "refaça igual, só corrigindo o texto para: ...".
